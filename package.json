@@ -1,0 +1,10 @@
+{
+  "name": "ifood-framework",
+  "version": "1.0.0",
+  "description": "Framework visual inspirado no iFood",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "author": "Seu Nome",
+  "license": "MIT"
+}
